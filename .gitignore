@@ -1,0 +1,17 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Packaging output
+dist/
+build/
+*.zip
+
+# User exports and recordings (written only when you choose a location)
+*.sqlite
+*.db
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/
