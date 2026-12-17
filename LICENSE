@@ -1,21 +1,46 @@
-MIT License
+CubeTwin — Satellite Digital Twin Learning Lab (First Principles Edition)
+Educational & Research Use License
 
-Copyright (c) 2026 gamyaaaerosystems
+Copyright (c) 2026 Gamyaa Aero Systems Private Limited, Bangalore, India.
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Permitted use. You may download, run, study and modify this software and its
+   documentation for personal learning, classroom teaching and non-commercial
+   academic research only.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Not for commercial use. You may not sell, license, rent, host as a paid
+   service, bundle into a commercial product or otherwise use this software or
+   any part of it for commercial purposes without prior written permission from
+   Gamyaa Aero Systems Private Limited.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Attribution. Copies and modified versions used for teaching or research must
+   keep this license, the copyright notice and the disclaimers below, and must
+   credit "CubeTwin — Gamyaa Aero Systems Private Limited".
+
+4. Names and logos. The names "CubeTwin" and "Gamyaa" and the Gamyaa logos in
+   assets/ may not be used to endorse or promote derived works without prior
+   written permission.
+
+5. Third-party components. Python, Tcl/Tk and SQLite are licensed by their
+   respective owners under their own licenses (see THIRD_PARTY_LICENSES.md).
+   This license does not change those terms.
+
+6. Disclaimers. This is an educational simulation only. It is not
+   flight-qualified software, it is not intended for real spacecraft command or
+   control, its engineering models are simplified, and its results require
+   independent validation before any real-world engineering use.
+
+7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO
+   EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+   ITS USE.
+
+For commercial licensing, contact Gamyaa Aero Systems Private Limited
+(https://gamyaa.in/).
+
+Note on earlier versions: the initial commit of this repository (75a045f) was
+published under the MIT License. Copies obtained under that commit may remain
+covered by the MIT License; this license applies to this and later versions.
+This text has not been reviewed by a lawyer.
